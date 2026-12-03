@@ -1,0 +1,25 @@
+{
+  "name": "consent-check",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Checks what a website loads before the visitor has consented: trackers, ad pixels, embeds, fonts and cookies, plus which consent tool is in use.",
+  "license": "MIT",
+  "author": "Dominik Reydt",
+  "repository": { "type": "git", "url": "https://github.com/ubermog/consent-check" },
+  "bin": { "consent-check": "src/cli.ts" },
+  "scripts": {
+    "check-site": "tsx src/cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "playwright": "1.62.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.1",
+    "tsx": "4.23.1",
+    "typescript": "5.9.3",
+    "vitest": "3.2.7"
+  }
+}
